@@ -2,7 +2,7 @@
 
 Express + MongoDB backend for the GreenBasket smart grocery marketplace and delivery system.
 
-**Live API URL:** _add after deployment_
+Live API URL: https://greenbasket-server-flim.vercel.app
 
 ## Key features
 - Custom JWT authentication with admin, store manager and customer roles; Google sign-in; password reset
